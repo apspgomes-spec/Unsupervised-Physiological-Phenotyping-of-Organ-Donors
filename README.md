@@ -1,5 +1,7 @@
 # Unsupervised Physiological Phenotyping of Organ Donors Across the Procurement Process
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697392.svg)](https://doi.org/10.5281/zenodo.24697392)
+
 Analytical code accompanying Gomes A and Fernandes AP. *Clinical Transplantation* (2026), e70760. [Published article](https://doi.org/10.1111/ctr.70760).
 
 ## Status
