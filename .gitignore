@@ -198,6 +198,31 @@ cython_debug/
 #   Ignore directories containing user credentials, local state, and settings.
 #   Learn more at https://abstra.io/docs
 .abstra/
+# Credentialed data and local outputs
+ORCHID_CSV/
+data/
+outputs/
+results/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.sav
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.pdf
+*.png
+*.svg
+*.zip
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
 
 # Visual Studio Code
 #   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore that
