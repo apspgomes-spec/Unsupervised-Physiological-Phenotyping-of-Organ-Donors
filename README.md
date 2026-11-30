@@ -3,7 +3,21 @@
 Analytical code accompanying Gomes A and Fernandes AP. *Clinical Transplantation* (2026), e70760. [Published article](https://doi.org/10.1111/ctr.70760).
 
 ## Status
-Release candidate. Author-run notebook outputs were reviewed against the published main article and show agreement for the principal and selected secondary analyses. A fresh-kernel run of this cleaned package remains pending. See `VALIDATION.md`.
+
+Version 1.0.0 — Author-validated reproducibility pipeline.
+
+The notebook was successfully executed from start to finish
+in a fresh Python 3.12.8 kernel using ORCHID version 2.1.1.
+
+The primary findings and selected secondary analyses were
+verified against the published article, including cohort
+sizes, physiological feature counts, phenotype distributions,
+cluster stability, adjusted odds ratios, marginal probabilities,
+organ-specific associations, and sensitivity analyses.
+
+See [VALIDATION.md](VALIDATION.md) for validation details
+and remaining limitations.
+
 
 ## Data access
 The study uses ORCHID v2.1.1 ([PhysioNet](https://physionet.org/content/orchid/2.1.1/), DOI: 10.13026/rfeq-j318). Obtain access directly through PhysioNet and comply with its credentialing and data-use requirements. No source data, donor-level outputs, or fitted artifacts are distributed here.
