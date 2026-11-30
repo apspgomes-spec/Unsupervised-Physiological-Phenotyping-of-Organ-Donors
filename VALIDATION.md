@@ -37,3 +37,44 @@ Complete-case clustering ARI range 0.951–0.994 matches the article. All 18 est
 - Full supplementary tables were not provided separately; compare detailed feature lists, all supplementary results and timing tables if available. Timing optimizer uses model-based inference; verify against supplementary specifications. Dedicated final scripts for published Figure 2 and Figure S1 are not included.
 - Confirm rights, code licensing and PhysioNet data-use compliance. No license selected yet.
 - Upload only the clean package, never the executed notebook or generated files. The gitignore is not a security boundary and does not protect browser uploads.
+- 
+## Final author validation — November 30, 2026
+
+The cleaned reproducibility notebook was successfully
+executed from start to finish in a fresh kernel without
+execution errors, using Python 3.12.8 and ORCHID v2.1.1.
+
+The exact versions of the principal Python dependencies
+used during validation are provided in requirements.txt.
+
+### Primary model reproducibility
+
+| Scenario | Model N | Events | Published aOR | Reproduced aOR |
+|---|---:|---:|---:|---:|
+| 1 | 7025 | 6780 | 2.179 | 2.179095 |
+| 2 | 1761 | 1487 | 0.657 | 0.656909 |
+| 3 | 7967 | 7025 | 2.383 | 2.383181 |
+| 4 | 3125 | 1761 | 1.336 | 1.335671 |
+
+All four primary adjusted odds ratios were reproduced
+to the precision reported in the published article.
+
+Automated checks also confirmed cohort sizes, feature
+counts, and phenotype distributions across all four
+analytical scenarios.
+
+### Remaining limitations
+
+Validation was performed by the study author and does
+not constitute independent external reproduction.
+
+Exact graphical reproduction of every published figure
+and exhaustive verification of every supplementary
+table were not individually assessed.
+
+Installation in a newly created Python environment
+has not been independently tested.
+
+No individual-level ORCHID data or executed notebook
+outputs are distributed through this repository.
+
