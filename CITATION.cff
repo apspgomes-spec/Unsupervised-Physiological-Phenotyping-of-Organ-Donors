@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "Unsupervised Physiological Phenotyping of Organ Donors Across the Procurement Process"
+type: software
+authors:
+  - family-names: Gomes
+    given-names: António
+  - family-names: Fernandes
+    given-names: Ana P.
+preferred-citation:
+  type: article
+  title: "Unsupervised Physiological Phenotyping of Organ Donors Across the Procurement Process"
+  authors:
+    - family-names: Gomes
+      given-names: António
+    - family-names: Fernandes
+      given-names: Ana P.
+  journal: Clinical Transplantation
+  year: 2026
+  doi: 10.1111/ctr.70760
